@@ -1,0 +1,396 @@
+﻿cap,product,title,path,sha256,width,height,caption,note,original
+1,P14,Mapa Conceitual,imagens/cap01/P14/aabafb6c1238d17d_CNT735_Capitulo_01_P14_Mapa_Conceitual.png,aabafb6c1238d17d8a12e81c62744694d865021e228c02e04874bac16cdf9ef0,1620,1050,,,CNT735_Capitulo_01_P14_Mapa_Conceitual.png
+1,P15,Infografico,imagens/cap01/P15/05b62455fcc225f5_CNT735_Capitulo_01_P15_Infografico.png,05b62455fcc225f52c1d5f0fbbebd5b682928be9616526bb3f08109c0904ec7d,1620,1020,,,CNT735_Capitulo_01_P15_Infografico.png
+1,P22,F02 Histograma HIP,imagens/cap01/P22/ddea0e9f1766e2b8_F02_Histograma_HIP.png,ddea0e9f1766e2b88227cba03f8024109ed5869ed3c4b1ce92f25081571e0a41,1274,699,Exemplo complementar; não reproduz diâmetros originais da Fig. 1.2 · §1.8; P01 Forma_HIP · HIP,,F02_Histograma_HIP.png
+1,P22,F03 Normal,imagens/cap01/P22/1769305b1bc6c8b0_F03_Normal.png,1769305b1bc6c8b0559de052565964d3998024053a37c142119b16f8b80d470b,1274,700,"Área central de aproximadamente 95,45% · §1.9; P01 Normal · CAL",,F03_Normal.png
+1,P22,F04 Normal Student,imagens/cap01/P22/cb3667966bc1fa02_F04_Normal_Student.png,cb3667966bc1fa02a7621f5898512dcccc9a661aa379f1762cdb7b0d9a1386b9,1274,699,"Densidades teóricas, não observações · §1.13; P01 Normal · CAL",,F04_Normal_Student.png
+1,P22,F05 Margens,imagens/cap01/P22/bedc476ea514499d_F05_Margens.png,bedc476ea514499df50a12e8501c56aed4f4c0a1dcd2756df3ce1cb38fb6d6a1,1274,699,"Valores reportados, sem dados brutos n=3/7 · §1.14, Fig. 1.5; P01 Margens · EXT",,F05_Margens.png
+1,P22,F06 Outlier,imagens/cap01/P22/9e683b977689afde_F06_Outlier.png,9e683b977689afde6c6b0a81460aca6840b79fb46d0ce558e6a404a753118c70,1274,700,"Leitura aproximada da figura, não dado bruto · §1.17 Fig. 1.6; P01 Serie_DIG · DIG",,F06_Outlier.png
+1,P22,F07 Fe3O4,imagens/cap01/P22/891c04a077029a50_F07_Fe3O4.png,891c04a077029a501543de3d930b31e124f3989f7770ce01fa40467ef64d0b45,1274,699,"Médias, DP e IC condicionado à independência · P01 Descritiva; histórico 2025 · EXT/CAL; independência NV",,F07_Fe3O4.png
+1,P22,F08 Forma,imagens/cap01/P22/31d8552e83574bc0_F08_Forma.png,31d8552e83574bc0685ae852ee174f46defddfeaf00939a57dc5dff8f182aa51,1274,699,"Comparação construída para Q12 (n=100, média 0, s=1) · P01 Forma_HIP / Histograma · HIP/CAL",,F08_Forma.png
+1,P22,F09 SE,imagens/cap01/P22/158cf58af1fbd589_F09_SE.png,158cf58af1fbd589f93f92e797205c6c19354307e509a2730b6c437be5754c6a,1274,699,"PCG64 seed 73501, normal padrão, 2.000 repetições por n · P01 SE_Simulacao; Q11 · SIM/CAL",,F09_SE.png
+2,P14,Mapa Conceitual,imagens/cap02/P14/d5c08830d112e688_CNT735_Capitulo_02_P14_Mapa_Conceitual.png,d5c08830d112e688e4d4d006b6a8a525e3f399b621ed57d2622bca33a000db53,1396,795,,,CNT735_Capitulo_02_P14_Mapa_Conceitual.png
+2,P15,Infografico,imagens/cap02/P15/1d2c0e9349468670_CNT735_Capitulo_02_P15_Infografico.png,1d2c0e934946867029d6cdfde52b1a65ad5c8feffe28059869010b037966a946,1396,795,,,CNT735_Capitulo_02_P15_Infografico.png
+2,P22,F01 Histogramas,imagens/cap02/P22/adada0f085565eab_F01_Histogramas.png,adada0f085565eab8b11da0ad1bd4423a20b85389d48266e292a903d0318aa29,1679,829,Histogramas com cinco números de classes · EXT/CAL — TXT 2025,,F01_Histogramas.png
+2,P22,F02 ECDF,imagens/cap02/P22/2373f3e8aa25c87c_F02_ECDF.png,2373f3e8aa25c87cb0e04aea022b7e7a8983fe3fa92160061a9511a0f830cb18,1339,778,ECDF exata e CDF uniforme · EXT/CAL — TXT 2025,,F02_ECDF.png
+2,P22,F03 Lag Historico,imagens/cap02/P22/8ae8c45dd7e026c4_F03_Lag_Historico.png,8ae8c45dd7e026c4d7151cf85c09cc37e4ebd6f7dfdc893cda1bb07c273b3151,999,827,Ordem histórica · EXT/CAL ou HIP/CAL — mesmos valores,,F03_Lag_Historico.png
+2,P22,F04 Lag Ordenado,imagens/cap02/P22/2c2e8bb50c886f26_F04_Lag_Ordenado.png,2c2e8bb50c886f266f0f7131fb0e5f75f484191d32e745e7d4c3b13a2ffbf9d8,999,827,Mesmos valores em ordem crescente · EXT/CAL ou HIP/CAL — mesmos valores,,F04_Lag_Ordenado.png
+2,P22,F05 DP EP,imagens/cap02/P22/09dfe9b41df59b2a_F05_DP_EP.png,09dfe9b41df59b2a163bf5e8d28a202997f1ca9dcce3e1c575641cc8eeb63f85,1339,791,DP e EP em função de N · EXT/CAL — prefixos aninhados,,F05_DP_EP.png
+2,P22,F06 Uniforme Normal,imagens/cap02/P22/34e91e071a300a5f_F06_Uniforme_Normal.png,34e91e071a300a5fc65805b7d734184728c3398059b8dd391b21e908c302f26a,1339,796,"Uniforme e normal simuladas · SIM — PCG64, seed raiz 73502",,F06_Uniforme_Normal.png
+2,P22,F07 MC Area,imagens/cap02/P22/c6d49d6a2510d8fe_F07_MC_Area.png,c6d49d6a2510d8fe3edad08689648ecbe5795593af26b8cadda5e97a26a21af4,999,914,Amostragem espacial no domínio unitário · SIM/CAL — união disjunta círculo-elipse,,F07_MC_Area.png
+2,P22,F08 MC Convergencia,imagens/cap02/P22/499b5a1d9ca8d8aa_F08_MC_Convergencia.png,499b5a1d9ca8d8aaa2f81835ec9ab0882912d8d601a59eb164798f6cf88cc88a,1339,792,Convergência da dispersão de p̂ · SIM — réplicas binomiais,,F08_MC_Convergencia.png
+2,P22,F09 MC Trajetoria,imagens/cap02/P22/7cdd18a5c36763e7_F09_MC_Trajetoria.png,7cdd18a5c36763e73fdff0c0d6265609d28c31a820fd8eb069dd4b0fe694cd01,1340,791,Trajetória cumulativa Monte Carlo · SIM/CAL — prefixos dependentes,,F09_MC_Trajetoria.png
+3,P14,Mapa Conceitual,imagens/cap03/P14/4d2ddc7d640c9b08_CNT735_Capitulo_03_P14_Mapa_Conceitual.png,4d2ddc7d640c9b089774d6158561f2513ab21bc795c52bcca547eed65e4a8575,1800,1080,,,CNT735_Capitulo_03_P14_Mapa_Conceitual.png
+3,P15,Infografico,imagens/cap03/P15/388cf6630fa35da8_CNT735_Capitulo_03_P15_Infografico.png,388cf6630fa35da8f564d86ccd69937ec1fc3c9d667b0fdca42cbf247ad52721,1800,1080,,,CNT735_Capitulo_03_P15_Infografico.png
+3,P22,Fig01 Escala comum,imagens/cap03/P22/7dd928588017bfcb_Fig01_Escala_comum.png,7dd928588017bfcb3a43a2bfb15a9b2ccfdce52ca3751fdda62ae16d96bafd02,1820,1100,"Séries sobrepostas e separadas, eixo vertical −0,1 a 1,1; todos os pontos. · CAL a partir de TXT CAP02",,Fig01_Escala_comum.png
+3,P22,Fig02 Autoescala,imagens/cap03/P22/a0f856b544a8bd81_Fig02_Autoescala.png,a0f856b544a8bd81c77e8b99690ff39e3b42073f59e7e6c3a70577dbbb8710ba,1820,1046,Mesmos dados em autoescala e escala comum. · CAL a partir de TXT CAP02,,Fig02_Autoescala.png
+3,P22,Fig03 Funcoes derivadas,imagens/cap03/P22/d52fa523ccdc33a5_Fig03_Funcoes_derivadas.png,d52fa523ccdc33a55e41c76b292ce0d04f9182dc35ea48a4b82c8ffb0355c04d,2000,740,Curvas teóricas DER; |g′(x)| < 1 indica compressão local; > 1 expansão. · CAL a partir de TXT CAP02,,Fig03_Funcoes_derivadas.png
+3,P22,Fig04 Histogramas densidades,imagens/cap03/P22/6ae2e4971062edf2_Fig04_Histogramas_densidades.png,6ae2e4971062edf2e47db53383695118d66f2bb9ac4889c4d9e59ba0e1f02cba,2000,1244,Contagens/Nh; probabilidade teórica integrada na classe; picos singulares podem ultrapassar o eixo. · CAL a partir de TXT CAP02,,Fig04_Histogramas_densidades.png
+3,P22,Fig05 Sensibilidade bins,imagens/cap03/P22/e8da5f73a26b19f7_Fig05_Sensibilidade_bins.png,e8da5f73a26b19f7175f55e0325f4c1b00d68c6ee274f405c92d1fa51ff4dd3c,1820,1460,"Três larguras de classe em cosseno, quadrado e log. · CAL a partir de TXT CAP02",,Fig05_Sensibilidade_bins.png
+3,P22,Fig06 QQ Normal,imagens/cap03/P22/6d18c5e05c41ec3f_Fig06_QQ_Normal.png,6d18c5e05c41ec3f7b258aaedf883d44f8d45687eaa7f3ed7c645fc20277d33b,1820,1100,"Q–Q com média e DP amostral; a reta é referência, não regressão. · CAL a partir de TXT CAP02",,Fig06_QQ_Normal.png
+3,P22,Fig07 Residuos CDF,imagens/cap03/P22/56fc31b660b37943_Fig07_Residuos_CDF.png,56fc31b660b379439ce7c0d5b8db49f2906b8d896ddf662de87fc0678fb8922c,1820,1100,Diferenças ECDF–CDF (lado direito dos saltos); D exato em JSON usa ambos os lados. · CAL a partir de TXT CAP02,,Fig07_Residuos_CDF.png
+3,P22,Fig08 Nanoparticulas HIP,imagens/cap03/P22/52ce4bdea8fe92d4_Fig08_Nanoparticulas_HIP.png,52ce4bdea8fe92d47f9e0d07a99e0ac7279f360417c11dac4dccd26bc1eb4dc4,1928,686,"d=20+40X, A=πd², V=πd³/6; caso HIP/CAL. · HIP/CAL: diâmetros sintéticos pareados",,Fig08_Nanoparticulas_HIP.png
+3,P22,Fig09 Convergencia SIM,imagens/cap03/P22/81b9649ca5ccf809_Fig09_Convergencia_SIM.png,81b9649ca5ccf809671fc5cc48a1dc039b11fbb79df4fd2b6907dc1f9d3f6db6,1226,758,100 réplicas independentes por n; PCG64 seed 73503; sin(U). · SIM PCG64 seed 73503,,Fig09_Convergencia_SIM.png
+4,P14,Mapa Conceitual,imagens/cap04/P14/d21a3c43d7d80576_CNT735_Capitulo_04_P14_Mapa_Conceitual.png,d21a3c43d7d80576efbdcfc8431becfd54a3e6c90c14ef2c34410b30a1182e37,1430,936,,,CNT735_Capitulo_04_P14_Mapa_Conceitual.png
+4,P15,Infografico,imagens/cap04/P15/babeb01b5a67e60c_CNT735_Capitulo_04_P15_Infografico.png,babeb01b5a67e60c38791508c7dfd461f0a8d1dc34c20a03888c815d89623d7e,1430,936,,,CNT735_Capitulo_04_P15_Infografico.png
+4,P22,Fig01 Boxplots,imagens/cap04/P22/4c9b942d8f56c125_Fig01_Boxplots.png,4c9b942d8f56c125ddade4b8ebcef7104292c63530fd97ecf8d41ac297e1bc7f,2051,625,,,Fig01_Boxplots.png
+4,P22,Fig02 DP,imagens/cap04/P22/b68963bb98917d4b_Fig02_DP.png,b68963bb98917d4bca9fe715033e824112957ba51b56d0881b8565d9d9e14420,2051,678,,,Fig02_DP.png
+4,P22,Fig03 IC95,imagens/cap04/P22/45d49b8452dbca45_Fig03_IC95.png,45d49b8452dbca45f0b1a3e1bb5dd0972730e91f1c56250825c65b2f55479751,2051,678,,,Fig03_IC95.png
+4,P22,Fig04 Residuos,imagens/cap04/P22/4588213c8601c765_Fig04_Residuos.png,4588213c8601c765a98bcf76f9a40030b2a601fabc09c191bba6a795b70e80a4,2048,660,,,Fig04_Residuos.png
+4,P22,Fig05 Hist Residuos,imagens/cap04/P22/70ba0bc5c8b0ae82_Fig05_Hist_Residuos.png,70ba0bc5c8b0ae820b110e33ac749b927b7f5fe4a17e679c6a3e0cdbabf73ceb,2051,661,,,Fig05_Hist_Residuos.png
+4,P22,Fig06 QQ Grupos,imagens/cap04/P22/08f72906fbcd3e0e_Fig06_QQ_Grupos.png,08f72906fbcd3e0e709859fe834ebe744125985ee95c69a5911cb64cb00cb26c,2051,1457,,,Fig06_QQ_Grupos.png
+4,P22,Fig07 Vinculos,imagens/cap04/P22/45ab2a189df84048_Fig07_Vinculos.png,45ab2a189df84048fe65b392916d3af99cd60704171beda34819b5f043225428,1601,678,,,Fig07_Vinculos.png
+4,P22,Fig08 Exercicio Pareado,imagens/cap04/P22/40d81f71ad52f77c_Fig08_Exercicio_Pareado.png,40d81f71ad52f77c541ff0d183e47a754ed834f1aacca4d8c0f6a37a23000558,1331,701,,,Fig08_Exercicio_Pareado.png
+4,P22,Fig09 Pares,imagens/cap04/P22/d80cd9f937d63b1d_Fig09_Pares.png,d80cd9f937d63b1d6304b9a803a652e6b0df1295405aecb1e2275170a93a5def,1512,737,,,Fig09_Pares.png
+5,P14,Mapa Conceitual,imagens/cap05/P14/8cb1b254454f77df_CNT735_Capitulo_05_P14_Mapa_Conceitual.png,8cb1b254454f77df3c09334bd9b87b265302b4311711e5c48f09b592589635bc,1291,867,,,CNT735_Capitulo_05_P14_Mapa_Conceitual.png
+5,P15,Infografico,imagens/cap05/P15/b7a0321be5b26737_CNT735_Capitulo_05_P15_Infografico.png,b7a0321be5b26737309e4d33882008e1f4fa5a658816d2db583d1577f4eec7cb,1291,701,,,CNT735_Capitulo_05_P15_Infografico.png
+5,P22,Fig01 Series,imagens/cap05/P22/e50546ade70d2235_Fig01_Series.png,e50546ade70d223513a5bd46b35eb4da4a3bea9e64e4dfc24e3fe5be0cc75abb,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig01_Series.png
+5,P22,Fig02 Zoom,imagens/cap05/P22/2a737bd395cefa9a_Fig02_Zoom.png,2a737bd395cefa9a483b7ae4aa5a37feda33073cf27ba14c5d511ce43be78741,1453,773,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig02_Zoom.png
+5,P22,Fig03 RMSE,imagens/cap05/P22/851d7d7d50c098ce_Fig03_RMSE.png,851d7d7d50c098cec27e4aed0fcb56e8a84b0f6dc33355503a613e0cf6aca567,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig03_RMSE.png
+5,P22,Fig04 R2,imagens/cap05/P22/0811d7da5232178c_Fig04_R2.png,0811d7da5232178cc35227418206f42bef78f1c86b2d994aabd59ef83c663868,1453,771,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig04_R2.png
+5,P22,Fig05 Residuos,imagens/cap05/P22/1758df777ff96d52_Fig05_Residuos.png,1758df777ff96d5294ffc255c30f19502f0aefb2391b2a65ab91776ae7b7fb31,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig05_Residuos.png
+5,P22,Fig06 Observado Predito,imagens/cap05/P22/d934c2428073e813_Fig06_Observado_Predito.png,d934c2428073e8132e53202f6734d62211927916a2e6529d38c53640f1818c36,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig06_Observado_Predito.png
+5,P22,Fig07 Residuos Predito,imagens/cap05/P22/29e339bbab818925_Fig07_Residuos_Predito.png,29e339bbab81892554db55a490ddc7269131aa19229214411e6c5735c326484e,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig07_Residuos_Predito.png
+5,P22,Fig08 Histograma,imagens/cap05/P22/676b640a41c5941a_Fig08_Histograma.png,676b640a41c5941ac973ba11ffa82a4fb41f505481577ac4af1101bea3b7d773,1453,771,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig08_Histograma.png
+5,P22,Fig09 Intervalos,imagens/cap05/P22/17c20207a01b6203_Fig09_Intervalos.png,17c20207a01b6203fc36beb0c3b3f073119119f18745ca398bc286448df80342,1453,771,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig09_Intervalos.png
+5,P22,Fig10 WLS,imagens/cap05/P22/ca703cac4db686c9_Fig10_WLS.png,ca703cac4db686c94b3a2b8a50268ae5421c294073be0b61b5f0b9e746ae1156,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig10_WLS.png
+5,P22,Fig11 Pesos,imagens/cap05/P22/720fd652a9d8d177_Fig11_Pesos.png,720fd652a9d8d17799aeb55538538c14659ed58190e9b2b48d693b7513036337,1453,772,,"# Figuras CAP05
+Todas CAL sobre dados SIM/EXT; base P17 Dados_Principais_100.csv. Eixos em unidade Y não física confirmada. Fig09 mostra meias-larguras, Fig10 banda artificial, não intervalo inferencial. Reproduzir com Python, numpy, matplotlib.",Fig11_Pesos.png
+6,P14,Mapa Conceitual,imagens/cap06/P14/6dbbfa44c10092b8_CNT735_Capitulo_06_P14_Mapa_Conceitual.png,6dbbfa44c10092b822d29e6925555762ae21a0a736f6f392d7cb344e89f3f3b6,1584,943,,,CNT735_Capitulo_06_P14_Mapa_Conceitual.png
+6,P15,Infografico,imagens/cap06/P15/1a590b431ab21bc8_CNT735_Capitulo_06_P15_Infografico.png,1a590b431ab21bc87f0574352f4f340fe97485566093fdaa3e8d16d3eef5f910,1584,751,,,CNT735_Capitulo_06_P15_Infografico.png
+6,P22,Fig01 Dominio,imagens/cap06/P22/2069dae6ddc90071_Fig01_Dominio.png,2069dae6ddc900710d7dc2686ef6d102ad40e27ea312d4ea1ef550d93356298b,1291,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig01_Dominio.png
+6,P22,Fig02 Fronteira,imagens/cap06/P22/050e07c86bd42da3_Fig02_Fronteira.png,050e07c86bd42da33ad5913319a311e9fbadbc05f04484462d9cdf1acc4d4a55,1291,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig02_Fronteira.png
+6,P22,Fig03 RMSE,imagens/cap06/P22/6d342ccd831fa7f9_Fig03_RMSE.png,6d342ccd831fa7f91e101d25dea5e521dc82905c40defbf1ff12b74219427d39,1290,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig03_RMSE.png
+6,P22,Fig04 R2,imagens/cap06/P22/4d66b4724ac5e102_Fig04_R2.png,4d66b4724ac5e102b5c530e639ceb24188be515337585f2ecb62b96e97f87d14,1290,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig04_R2.png
+6,P22,Fig05 Ajuste,imagens/cap06/P22/576f1c2e8e9de504_Fig05_Ajuste.png,576f1c2e8e9de50494149224d5bbc4f1966899d40412120c3cb53a7fd19f2a3e,1291,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig05_Ajuste.png
+6,P22,Fig06 Observado,imagens/cap06/P22/5e8243991f3796bd_Fig06_Observado.png,5e8243991f3796bd0ffe430269ced0bf6da00378ff456c1d7f6430889cf071fd,1291,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig06_Observado.png
+6,P22,Fig07 Residuos,imagens/cap06/P22/ba502f0f1922c913_Fig07_Residuos.png,ba502f0f1922c913f87275ce0230d429195e38842ce3126c7be7b44f75bc3a2d,1291,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig07_Residuos.png
+6,P22,Fig08 Mecanismos,imagens/cap06/P22/fe74cb20cfe7a867_Fig08_Mecanismos.png,fe74cb20cfe7a86725116f48e01465bf6592e208b055bade0c60a8b6e31bfb23,1290,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig08_Mecanismos.png
+6,P22,Fig09 Janela,imagens/cap06/P22/0fc0c805ccbec3c9_Fig09_Janela.png,0fc0c805ccbec3c9163f505537ef50a5139df4c6e306eba4e70965ca86174b2d,1290,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig09_Janela.png
+6,P22,Fig10 MC,imagens/cap06/P22/c2689bf14e96fcc7_Fig10_MC.png,c2689bf14e96fcc7035c1f438c9011b501affc6a09f63fbd46d983a4152925ce,1291,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig10_MC.png
+6,P22,Fig11 Pesos,imagens/cap06/P22/7f068a81560c3785_Fig11_Pesos.png,7f068a81560c3785195930d0e9b9a7a27913352cf6ac4971cd3ff66e889cd81d,1290,683,,"# Galeria CAP06
+11 figuras CAL/SIM, nenhuma medição física. Fig11 ilustra uma regra algébrica de pesos, não ajuste inferencial. Fig10 contém 500 realizações independentes; os dois C compartilham o vetor em cada réplica. Fig04 omite D=0 na escala log. Reproduzir com Python, NumPy, Matplotlib e P17.",Fig11_Pesos.png
+7,P14,Mapa Conceitual,imagens/cap07/P14/037f1a14c9ad7f40_CNT735_Capitulo_07_P14_Mapa_Conceitual.png,037f1a14c9ad7f40e844757d21c1798140310262ee5bda731320b2d504526656,1351,950,,,CNT735_Capitulo_07_P14_Mapa_Conceitual.png
+7,P15,Infografico,imagens/cap07/P15/37bb1a39809b1ba0_CNT735_Capitulo_07_P15_Infografico.png,37bb1a39809b1ba0f3b7b93314e55f38564947922ec0b8e0561b7087a215dd74,1351,950,,,CNT735_Capitulo_07_P15_Infografico.png
+7,P22,Fig01 Resistencia,imagens/cap07/P22/f1c53d240e46d0f5_Fig01_Resistencia.png,f1c53d240e46d0f57cb16e0af066b92dbebe419776bfc621d83770290c4dec5b,1388,743,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig01_Resistencia.png
+7,P22,Fig02 Intervalos,imagens/cap07/P22/38a61f56f518efe0_Fig02_Intervalos.png,38a61f56f518efe0578181f5fa6f87853d42edcf93aef98e0739b1d5f39d2f9a,1390,744,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig02_Intervalos.png
+7,P22,Fig03 Condutancia,imagens/cap07/P22/4c8679063beea793_Fig03_Condutancia.png,4c8679063beea793f1384dcd874840c9ecfaca1a2b2c8dbc6d805e6d057611a5,1389,743,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig03_Condutancia.png
+7,P22,Fig04 Progressiva,imagens/cap07/P22/6e4f85a254a2db1b_Fig04_Progressiva.png,6e4f85a254a2db1be6527172b78ed568cf73b24a06d3beae07fb813262c38cc3,1389,743,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig04_Progressiva.png
+7,P22,Fig05 Central,imagens/cap07/P22/b91a6f79314db6ce_Fig05_Central.png,b91a6f79314db6ce081c106e5dd635d787e2dd89083d493e78730ac271ec106b,1389,743,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig05_Central.png
+7,P22,Fig06 Zoom,imagens/cap07/P22/1af6d6d315c754ef_Fig06_Zoom.png,1af6d6d315c754ef51224b52a2d96428c216029406e6be6131ccafc5ccd818d3,1389,743,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig06_Zoom.png
+7,P22,Fig07 MM,imagens/cap07/P22/c0f98f869703ad91_Fig07_MM.png,c0f98f869703ad916e011ec44a6cc285c6193b42195e66ad78dc481bd2fe019d,1389,743,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig07_MM.png
+7,P22,Fig08 Ruido,imagens/cap07/P22/5173695c96d8cd6c_Fig08_Ruido.png,5173695c96d8cd6c629c5a95747935ddaf4fc6f7ba87b4dc27abeca61c0bb787,1382,739,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig08_Ruido.png
+7,P22,Fig09 Convergencia,imagens/cap07/P22/11a5ee677eb215ee_Fig09_Convergencia.png,11a5ee677eb215ee247cbc74dfd95cac0a0f6650abf3d909383ffef492a5fd41,1382,739,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig09_Convergencia.png
+7,P22,Fig10 Precisao,imagens/cap07/P22/4ca6a5c9f6cd079a_Fig10_Precisao.png,4ca6a5c9f6cd079aea276d8801bdd1dc65714e195a8c9ade88b72318a8e70d82,1388,744,,"# Galeria científica CAP07
+
+Fig01 EXT, Fig02–07 e Fig10 CAL; Fig08–09 SIM. Os SVG e PNG são derivados da mesma geração. Reproduzir com Python, NumPy e Matplotlib, mantendo estrutura do ZIP. G inválida fica ausente, sem imputação. Não contar eventos a partir das figuras.",Fig10_Precisao.png
+8,P14,Mapa Conceitual,imagens/cap08/P14/c8637de55c011e15_CNT735_Capitulo_08_P14_Mapa_Conceitual.png,c8637de55c011e156bb57c5313b33adb549f54aa38f46f2ee6b4a21549e105f6,1100,760,,,CNT735_Capitulo_08_P14_Mapa_Conceitual.png
+8,P15,Infografico,imagens/cap08/P15/7b99a9ec9a7e3812_CNT735_Capitulo_08_P15_Infografico.png,7b99a9ec9a7e3812ca492589ff0bc68eafbfac28293c291869ac28f80ad7563a,1100,760,,,CNT735_Capitulo_08_P15_Infografico.png
+8,P22,Fig01 Criticos,imagens/cap08/P22/bdb93f6c2b5cc47e_Fig01_Criticos.png,bdb93f6c2b5cc47ec55055ecbfce22a2464e7ef3215300593cc62026f0521caa,1360,748,,,Fig01_Criticos.png
+8,P22,Fig02 Ordem Sorteio,imagens/cap08/P22/7617d45b5df2b8b6_Fig02_Ordem_Sorteio.png,7617d45b5df2b8b6485775cb6c20e39b6e679b9863010d9a2fed67dc57a6bd89,1360,748,,,Fig02_Ordem_Sorteio.png
+8,P22,Fig03 Ordenado X,imagens/cap08/P22/869392c3b61248e8_Fig03_Ordenado_X.png,869392c3b61248e88b5f7099dc8a187bc623412cdec13f4fe80dea4f30c3ea82,1360,748,,,Fig03_Ordenado_X.png
+8,P22,Fig04 Extremos MC,imagens/cap08/P22/eaeb7d117573c755_Fig04_Extremos_MC.png,eaeb7d117573c75581846fbadea334e3496742ea61cddf206035ab365172cefc,1360,748,,,Fig04_Extremos_MC.png
+8,P22,Fig05 Zeragem,imagens/cap08/P22/57c69e4bfabbf6f4_Fig05_Zeragem.png,57c69e4bfabbf6f4aca2fc36a4bce7794210d7c024fc5a5292d229d7535d09d5,1360,748,,,Fig05_Zeragem.png
+8,P22,Fig06 Convergencia,imagens/cap08/P22/15d7856687b71881_Fig06_Convergencia.png,15d7856687b71881241c3dce1a7a26392c46087fb14644cadb9e4e5b7bd0615e,1360,748,,,Fig06_Convergencia.png
+8,P22,Fig07 MC Malha,imagens/cap08/P22/fa1849ee08d57c65_Fig07_MC_Malha.png,fa1849ee08d57c65b8c6f6b97302a27e5e0a8e1a99ca5dc1e699e7d673575f94,1360,748,,,Fig07_MC_Malha.png
+8,P22,Fig08 Precisao,imagens/cap08/P22/a1901a62428d4ad8_Fig08_Precisao.png,a1901a62428d4ad88b1e4f167c1072cd3c12d8daa50ed24d912cddbca9829385,1360,748,,,Fig08_Precisao.png
+8,P22,Fig09 Cobertura,imagens/cap08/P22/a74bc0d1322728c7_Fig09_Cobertura.png,a74bc0d1322728c7f64bfbd2c503cbeed1a5de127203554be0ca3b28cf67e81b,1360,748,,,Fig09_Cobertura.png
+8,P22,Fig10 Derivada,imagens/cap08/P22/b34c4915023917a0_Fig10_Derivada.png,b34c4915023917a00e170c0d975ab4ad145b87c06a3d23190d62961e12bed8cd,1360,748,,,Fig10_Derivada.png
+9,P14,Mapa Conceitual,imagens/cap09/P14/56a85d866ecd4934_CNT735_Capitulo_09_P14_Mapa_Conceitual.png,56a85d866ecd4934dcd2b7281020b2707209d97ac6910271592b0b90ac8283e3,1430,867,,,CNT735_Capitulo_09_P14_Mapa_Conceitual.png
+9,P15,Infografico,imagens/cap09/P15/b95641f1d2b32f03_CNT735_Capitulo_09_P15_Infografico.png,b95641f1d2b32f03d178be8542559f9ef9f28b1e7c1a36b5d5a7e8dee6bf098b,1430,867,,,CNT735_Capitulo_09_P15_Infografico.png
+9,P22,Fig01 Top10,imagens/cap09/P22/8550b23f2bf6cf55_Fig01_Top10.png,8550b23f2bf6cf550e12fddf2b569c50c4e5e42702a476e28facc172b60b53a8,1422,791,,,Fig01_Top10.png
+9,P22,Fig02 f DF,imagens/cap09/P22/ac4fde7a70cdad4a_Fig02_f_DF.png,ac4fde7a70cdad4a251daea8951a20011191bb6b8b5750aa530942677cd5ee57,1422,790,,,Fig02_f_DF.png
+9,P22,Fig03 Coocorrencia,imagens/cap09/P22/004f1c2e90c7e9af_Fig03_Coocorrencia.png,004f1c2e90c7e9af16469512e5efd62e2042fd513ee64df236df17f89b700413,1250,1062,,,Fig03_Coocorrencia.png
+9,P22,Fig04 Anual,imagens/cap09/P22/53d3dbc1d5236536_Fig04_Anual.png,53d3dbc1d5236536ca00424bffaab75981bd2392264c16272499369cf4ea8e83,1421,700,,,Fig04_Anual.png
+9,P22,Fig05 Absoluta,imagens/cap09/P22/a0241beb2bed9127_Fig05_Absoluta.png,a0241beb2bed9127dcd0615a4c578d18183f908e069b2b3a3f943c870b66a9bf,1421,700,,,Fig05_Absoluta.png
+9,P22,Fig06 Relativa,imagens/cap09/P22/30640081af25e768_Fig06_Relativa.png,30640081af25e7683b65b2fcd7f4c8e9de2a2fad907277001d0be2d15ab28fbe,1421,700,,,Fig06_Relativa.png
+9,P22,Fig07 Mapa,imagens/cap09/P22/eb5d0ec4ccbf4d09_Fig07_Mapa.png,eb5d0ec4ccbf4d0950653fa145a2934bbb103f368d5e9f31c327959ff005ee34,1601,1060,,,Fig07_Mapa.png
+9,P22,Fig08 TLS,imagens/cap09/P22/823573cb98d8fd94_Fig08_TLS.png,823573cb98d8fd947cd829bb44ec215d9d374fc9a408a6a2afbdbc56010b1403,1242,791,,,Fig08_TLS.png
+9,P22,Fig09 Clusters,imagens/cap09/P22/14e479be382afa0b_Fig09_Clusters.png,14e479be382afa0bb9f7835093f05eb36ae27bc789bd5d0c95f3cf178762f7ce,1241,791,,,Fig09_Clusters.png
+9,P22,Fig10 Fatorial,imagens/cap09/P22/11b17bfabbdc97f7_Fig10_Fatorial.png,11b17bfabbdc97f7eeda093a3e148cd845035676d9afc783e4a1960bb831f665,1601,881,,,Fig10_Fatorial.png
+9,P22,Fig11 Bootstrap,imagens/cap09/P22/018a12928e010361_Fig11_Bootstrap.png,018a12928e010361197ba7b6eec0eac74ba615205ab0cba66da11797397e1e2d,1422,791,,,Fig11_Bootstrap.png
+9,P22,Fig12 PubMed,imagens/cap09/P22/9ce9a63ec9677166_Fig12_PubMed.png,9ce9a63ec96771662ffb5979e7b888b30d139569069240294c44d61f1cbba45b,1422,700,,,Fig12_PubMed.png
+10,P14,Mapa Conceitual,imagens/cap10/P14/bb34c1248415f68c_CNT735_Capitulo_10_P14_Mapa_Conceitual.png,bb34c1248415f68c9c1033975b5550f4f9b32c3068498f1a109b4388a836f9bd,1000,558,,,CNT735_Capitulo_10_P14_Mapa_Conceitual.png
+10,P15,Infografico,imagens/cap10/P15/38752b2f7bfc485a_CNT735_Capitulo_10_P15_Infografico.png,38752b2f7bfc485a02378b51c93da7aa56af56bd6fc3a522423deea3b455dda2,1000,622,,,CNT735_Capitulo_10_P15_Infografico.png
+10,P22,F01 Parcela,imagens/cap10/P22/ad853a6c649dfead_F01_Parcela.png,ad853a6c649dfeada901fbeee79794d06c96815680b52731d3b4d531b783ec56,1440,864,,,F01_Parcela.png
+10,P22,F02 Parcela,imagens/cap10/P22/c0ab58626d8a7248_F02_Parcela.png,c0ab58626d8a7248c386b179c5bcf047433385d6339f1107242f145774ed0b12,1440,864,,,F02_Parcela.png
+10,P22,F03 Parcela,imagens/cap10/P22/1f9f8835ccd6b466_F03_Parcela.png,1f9f8835ccd6b4660512cc10274de5b66a7796e1a6f67a89a7103adfc173dd48,1440,864,,,F03_Parcela.png
+10,P22,F04 Marginais,imagens/cap10/P22/9d5c3199f423afaf_F04_Marginais.png,9d5c3199f423afaf4cb2473fff13779fea518e1d424e5a0bfce416feee59ae62,1440,864,,,F04_Marginais.png
+10,P22,F05 Cobertura,imagens/cap10/P22/52c4eecd4ba4217b_F05_Cobertura.png,52c4eecd4ba4217bcf7f3a24079eb67d2b9664370aad2a90ed293b41d8738f0b,1440,864,,,F05_Cobertura.png
+10,P22,F06 Projecao,imagens/cap10/P22/b93c01212e6cfc8e_F06_Projecao.png,b93c01212e6cfc8e0171cf43c0591080162a11dfb59171ca40bd850346387393,1440,864,,,F06_Projecao.png
+10,P22,F07 Projecao,imagens/cap10/P22/32fe978da2322eaf_F07_Projecao.png,32fe978da2322eaf1b67778443d3f1fdff061b9db24626d3c162353d2582cc8e,1440,864,,,F07_Projecao.png
+10,P22,F08 Projecao,imagens/cap10/P22/9006b24d8c55df03_F08_Projecao.png,9006b24d8c55df0311bbf4108b6412b5ad1b92c8e9fbd918c6b1089ccbf5592c,1440,864,,,F08_Projecao.png
+10,P22,F09 Diagonal,imagens/cap10/P22/d6e69d60db0d75e1_F09_Diagonal.png,d6e69d60db0d75e18d227917c7b7b17c93fd88edf9830f6bb293663ef933b59d,1440,864,,,F09_Diagonal.png
+10,P22,F10 Convergencia,imagens/cap10/P22/3f5dbdf4c18cecb0_F10_Convergencia.png,3f5dbdf4c18cecb0de602a838fe134f20c32165f55ae0a5035dc1fd34c6b6a4a,1440,864,,,F10_Convergencia.png
+10,P22,F11 Superficie condicional,imagens/cap10/P22/f3f1532571938ab4_F11_Superficie_condicional.png,f3f1532571938ab4be1bca074dd98851ef1580ed2f01fe96604ef3dc49bd84c3,1440,864,,,F11_Superficie_condicional.png
+11,P14,Mapa Conceitual,imagens/cap11/P14/60dae63e328453ac_CNT735_Capitulo_11_P14_Mapa_Conceitual.png,60dae63e328453ac5deadb492bd6a6f73783e4421ad6071a2d44071ed5ec2117,1000,620,,,CNT735_Capitulo_11_P14_Mapa_Conceitual.png
+11,P15,Infografico,imagens/cap11/P15/edc14e49cd72c939_CNT735_Capitulo_11_P15_Infografico.png,edc14e49cd72c9396e55482d7d51384273838a7a07b226545a7f9374e4d73cd7,1000,620,,,CNT735_Capitulo_11_P15_Infografico.png
+11,P22,F01 Pressao EXT,imagens/cap11/P22/a581f0e3ac104b95_F01_Pressao_EXT.png,a581f0e3ac104b95c5fdfebc4b217021333410a012cad1251db5b1f2063643a9,1393,731,,,F01_Pressao_EXT.png
+11,P22,F02 Condutividade EXT,imagens/cap11/P22/159b86583e14de3a_F02_Condutividade_EXT.png,159b86583e14de3afc26fd7283e78bcba0c68d3bb04c4dda30b998edd7fd042a,1393,731,,,F02_Condutividade_EXT.png
+11,P22,F03 Indices CAL,imagens/cap11/P22/bea5f1dd3028543e_F03_Indices_CAL.png,bea5f1dd3028543efbd0411ed4f443d15817ad02ed5d8c041791ebf976fc50de,1393,731,,,F03_Indices_CAL.png
+11,P22,F04 Alinhamento CAL,imagens/cap11/P22/953ed66eac0a1d7a_F04_Alinhamento_CAL.png,953ed66eac0a1d7a9b7b76f232bbe11b12f49845ac5aed8a1a4ff2a06e8dd892,1393,731,,,F04_Alinhamento_CAL.png
+11,P22,F05 Diferenca CAL,imagens/cap11/P22/009883c35653e930_F05_Diferenca_CAL.png,009883c35653e93097447fa8e0532d64fa198a95332b3c317efc0e4676cab2e1,1393,731,,,F05_Diferenca_CAL.png
+11,P22,F06 P G CAL,imagens/cap11/P22/4fa6838faee5281f_F06_P_G_CAL.png,4fa6838faee5281fec75deb37f0fa9bc8dc94083376844a0916378430ba5e427,1393,731,,,F06_P_G_CAL.png
+11,P22,F07 LOO G CAL,imagens/cap11/P22/5527504a6f8e6ff8_F07_LOO_G_CAL.png,5527504a6f8e6ff858b91ba81bf1892943c641bc4ceb83830bdcbdee4c4924b7,1393,731,,,F07_LOO_G_CAL.png
+11,P22,F08 Malhas CAL,imagens/cap11/P22/27a0bc3c6368e74d_F08_Malhas_CAL.png,27a0bc3c6368e74d6f79a936184697c866358bd983250f0e73ffe0ebba919d68,1393,731,,,F08_Malhas_CAL.png
+11,P22,F09 Lacunas CAL,imagens/cap11/P22/2f4739d4f0ca583b_F09_Lacunas_CAL.png,2f4739d4f0ca583b25fad945508f196dad63315ee19a3f119ba71a390bfed30d,1393,731,,,F09_Lacunas_CAL.png
+11,P22,F10 Ruido SIM,imagens/cap11/P22/384dd50c71d41931_F10_Ruido_SIM.png,384dd50c71d41931ccf0022a4d48162b33f699d94b3cd1806b38f3570d558290,1393,731,,,F10_Ruido_SIM.png
+12,P14,Mapa Conceitual,imagens/cap12/P14/7ddadec452861f94_CNT735_Capitulo_12_P14_Mapa_Conceitual.png,7ddadec452861f94f4e339d75c8c81898478f66ef5d1c8cc485aa2583b15b836,1200,780,,,CNT735_Capitulo_12_P14_Mapa_Conceitual.png
+12,P15,Infografico,imagens/cap12/P15/3e6b3828e0d262a0_CNT735_Capitulo_12_P15_Infografico.png,3e6b3828e0d262a0cdc8017bd17f9568055788e53fb22270340f9e2441634486,1200,780,,,CNT735_Capitulo_12_P15_Infografico.png
+12,P22,F01 FTIR EXT,imagens/cap12/P22/5a06fb62aeee0682_F01_FTIR_EXT.png,5a06fb62aeee06820dba8172c6e2f27dae67e2431de18b53fd59908337aaf921,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F01_FTIR_EXT.png
+12,P22,F02 Absorbancia CAL,imagens/cap12/P22/8aad0e7541b5cabd_F02_Absorbancia_CAL.png,8aad0e7541b5cabd41fe3f2eb88428035ee4ef1444b114e03cf2d136c8291736,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F02_Absorbancia_CAL.png
+12,P22,F03 R2 CAL,imagens/cap12/P22/dd9eca5c8d95fa6b_F03_R2_CAL.png,dd9eca5c8d95fa6b3fc68d7d116eb8fd256c8a80178b4d2a50e47ca1da59cc19,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F03_R2_CAL.png
+12,P22,F04 Inclinacao CAL,imagens/cap12/P22/03896bcc809ee8ab_F04_Inclinacao_CAL.png,03896bcc809ee8ab265ba877d8f700754fc8dea9a7b640b31e7efd882a67e941,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F04_Inclinacao_CAL.png
+12,P22,F05 RMSE CAL,imagens/cap12/P22/e03fcb67c259e455_F05_RMSE_CAL.png,e03fcb67c259e45581d928f1e473f554552da90696cb9fc6231bf8f6350c2736,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F05_RMSE_CAL.png
+12,P22,F06 Ajuste2054 CAL,imagens/cap12/P22/b2e2d308980975e8_F06_Ajuste2054_CAL.png,b2e2d308980975e81773599094bb72edce46b20d95377295207093b6ea5defbf,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F06_Ajuste2054_CAL.png
+12,P22,F07 Residuos2054 CAL,imagens/cap12/P22/630b9104e96de98a_F07_Residuos2054_CAL.png,630b9104e96de98a6041f0decd25ddce96561a6e5b758014a681e836e059cc7e,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F07_Residuos2054_CAL.png
+12,P22,F08 Sensibilidade CAL,imagens/cap12/P22/e848ac0a1ff9b076_F08_Sensibilidade_CAL.png,e848ac0a1ff9b076d353bb4d59ed369909c5de6b545b3f29cf699a6790b7c580,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F08_Sensibilidade_CAL.png
+12,P22,F09 Distancias CAL,imagens/cap12/P22/4d597b296d1ec6ab_F09_Distancias_CAL.png,4d597b296d1ec6ab90efca132b9f0b77c843df26f6b4c7278ec6efb8194c8aa1,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F09_Distancias_CAL.png
+12,P22,F10 Temporal Diferencas CAL,imagens/cap12/P22/755110b99e200b02_F10_Temporal_Diferencas_CAL.png,755110b99e200b02bb5b0b07df9a6d7d07691204e3f0d52d5279ff1f4e560433,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F10_Temporal_Diferencas_CAL.png
+12,P22,F11 Ruido SIM,imagens/cap12/P22/b6bc060e32081ef8_F11_Ruido_SIM.png,b6bc060e32081ef85c9ef9e3b395b8dbf4c923552ea2f3348862ce875c9a908a,1475,774,,"# Galeria CAP12
+
+F01 EXT; F02–F10 CAL; F11 SIM. PNG e SVG. Reproduzir_Figuras.py requer NumPy e Matplotlib e lê os CSVs do P17. Os gráficos não demonstram identificação química.",F11_Ruido_SIM.png
+13,P14,Mapa Conceitual,imagens/cap13/P14/b8346ee0c504aaba_CNT735_Capitulo_13_P14_Mapa_Conceitual.png,b8346ee0c504aabab00c5716a6b4098350d7e5317a731869c44df9ca4d5a9a20,513,800,,,CNT735_Capitulo_13_P14_Mapa_Conceitual.png
+13,P15,Infografico,imagens/cap13/P15/651bf9f1460b6370_CNT735_Capitulo_13_P15_Infografico.png,651bf9f1460b637050503e03b39ce67f1f18eac950bd25c43824c3d6aa366834,441,631,,,CNT735_Capitulo_13_P15_Infografico.png
+13,P22,F01 Efeitos,imagens/cap13/P22/141a0a910fb40b7c_F01_Efeitos.png,141a0a910fb40b7c36ad4bfbaddb12320f8430c7a7503b38c16cc6a127e10e93,1231,600,"CAL: efeitos P, T, PT, em ton; Efeitos!D3:D5.",,F01_Efeitos.png
+13,P22,F02 Efeitos principais,imagens/cap13/P22/7b035a9884ca776e_F02_Efeitos_principais.png,7b035a9884ca776e047b3b6f3f1e2ccb1aaa1cd4725d6157724e7577dec57dda,1231,601,CAL: médias marginais; Efeitos!B3:C4.,,F02_Efeitos_principais.png
+13,P22,F03 Interacao,imagens/cap13/P22/153800c34ac6c414_F03_Interacao.png,153800c34ac6c414c19ed9636c6e5c8b41b214a1c4cb48ec69a51ab19d9ae12b,1231,601,EXT: quatro respostas; diferenças condicionais −28 e −34 ton.,,F03_Interacao.png
+13,P22,F04 Vertices,imagens/cap13/P22/7c8d47b0d0b6b227_F04_Vertices.png,7c8d47b0d0b6b227f52de7ceba54f1465efcd8b4553c8bfbd78cd1ba733b73df,961,763,EXT: posição das quatro respostas na região codificada.,,F04_Vertices.png
+13,P22,F05 Residuos,imagens/cap13/P22/bd2722941fcb13a9_F05_Residuos.png,bd2722941fcb13a9b1f3523f649d3a4ffe09b864964a888e74742f325f0f7296,1231,602,CAL: resíduos aditivos; Fatorial!J2:J5. Não são erro puro.,,F05_Residuos.png
+13,P22,F06 SQ,imagens/cap13/P22/bb6adc769ed94fff_F06_SQ.png,bb6adc769ed94fff113807e141fc9b7f692492f94bc64a74a2a9100afd5e1e3b,1230,583,"CAL: decomposição descritiva, sem teste F.",,F06_SQ.png
+14,P14,Mapa Conceitual,imagens/cap14/P14/52a87fc5a070ceb1_CNT735_Capitulo_14_P14_Mapa_Conceitual.png,52a87fc5a070ceb1e42c87eaea353f4bb568f5ba2c624086a3dd4a1095f26833,1023,937,,,CNT735_Capitulo_14_P14_Mapa_Conceitual.png
+14,P15,Infografico,imagens/cap14/P15/2682bbf4efd01beb_CNT735_Capitulo_14_P15_Infografico.png,2682bbf4efd01beb193e1a4c0f5c612a55d9939e5a089cda630271e1cd8c10c4,1023,937,,,CNT735_Capitulo_14_P15_Infografico.png
+14,P22,F01 Concordancia,imagens/cap14/P22/72280a6774130f68_F01_Concordancia.png,72280a6774130f687bb519a45c0bf73891e7d04371706d3daefa5c71b82e35b6,1094,775,CAL: três relações afins; identidade tracejada; Modelos!B2:E5.,,F01_Concordancia.png
+14,P22,F02 Residuos,imagens/cap14/P22/f8a3f2e4e1478863_F02_Residuos.png,f8a3f2e4e147886377fe05f663503e3a164c6f9696e656aad306d38a5d3993c6,1094,583,"CAL: erros de predição interna, Modelos!G2:I5.",,F02_Residuos.png
+14,P22,F03 RMSE,imagens/cap14/P22/77a10b5890fd48fd_F03_RMSE.png,77a10b5890fd48fddf0782410187158b3ecb20f249e03b5c061b39d8f0e7b8e5,934,550,CAL: RMSE = sqrt(SSE/n); Metricas!B3:E3.,,F03_RMSE.png
+14,P22,F04 Superficie,imagens/cap14/P22/3e7a4305e07d6bfd_F04_Superficie.png,3e7a4305e07d6bfd8ed035ff0585eeadaa260124caccf4e4419922fa956abbcb,768,783,"PRE: modelo M3 em [-1,1]²; pontos EXT; não validação física.",,F04_Superficie.png
+14,P22,F05 Contorno,imagens/cap14/P22/17214be27769ffd7_F05_Contorno.png,17214be27769ffd781c2fa30ab8004be29bb22d9884ad8b45c48e9be57598f43,935,775,PRE: interpolação bilinear; não medir nem extrapolar.,,F05_Contorno.png
+14,P22,F06 Interacao,imagens/cap14/P22/d4d01db589e01558_F06_Interacao.png,d4d01db589e01558abfcb6c4cf74b049192fb025358a9a90a776bb7cf48aacb0,1014,551,EXT/CAL: diferenças condicionais −28 e −34 ton; interação −3 ton.,,F06_Interacao.png
+15,P14,Mapa Conceitual,imagens/cap15/P14/b977762d8b8da464_CNT735_Capitulo_15_P14_Mapa_Conceitual.png,b977762d8b8da464214814ff871e77e4b6d359f71f5c9b3bcc866c58acfece7e,1023,937,,,CNT735_Capitulo_15_P14_Mapa_Conceitual.png
+15,P15,Infografico,imagens/cap15/P15/71ee0625995eb393_CNT735_Capitulo_15_P15_Infografico.png,71ee0625995eb3939a85cb349bc5e4b2cff569f6550df215458314e5f3757181,1023,937,,,CNT735_Capitulo_15_P15_Infografico.png
+15,P22,Massa 01 LC,imagens/cap15/P22/a6df6a57be19b875_Massa_01_LC.png,a6df6a57be19b8758ccec3b07e18d963b75d3fe26d021f2a03fc393baa593797,1099,666,CAL: semiamplitudes formais; não intervalos experimentais.,,Massa_01_LC.png
+15,P22,Massa 02 Concordancia,imagens/cap15/P22/a8b30a882269734f_Massa_02_Concordancia.png,a8b30a882269734f8303fa45d870d55deaa4ddd9679488032dc8cde560405a11,1019,746,CAL/PRE: identidade; médias e registros individuais.,,Massa_02_Concordancia.png
+15,P22,Massa 03 Residuos,imagens/cap15/P22/d9956924bee66112_Massa_03_Residuos.png,d9956924bee661124f93935700411fe5ca38ec57ab8a6e1bad2dcbf059c5d28a,1018,682,CAL: não são resíduos de experimentos independentes.,,Massa_03_Residuos.png
+15,P22,Massa 04 Superficie,imagens/cap15/P22/2278fc13ba886acc_Massa_04_Superficie.png,2278fc13ba886acc43c41c4337bbc418ebd4c1f5e4b35f829a606bd7eb5973e7,850,860,PRE: superfície do modelo; pontos CAL são médias documentais.,,Massa_04_Superficie.png
+15,P22,Massa 05 Contorno,imagens/cap15/P22/0b10ab643afdffea_Massa_05_Contorno.png,0b10ab643afdffead46854056875775af6c8623dd9aa883974889e707aae9d1f,936,779,"PRE: contornos no domínio fechado [-1,+1]².",,Massa_05_Contorno.png
+15,P22,Massa 06 Envelopes,imagens/cap15/P22/6d8dc5f374c907ee_Massa_06_Envelopes.png,6d8dc5f374c907ee72da2c48cf58e607fefda0c2fb9954c6940f61a518809aef,884,891,PRE/CAL: média ± modelo de LC formal; não banda de IC/IP.,,Massa_06_Envelopes.png
+15,P22,Massa 07 Contorno LC,imagens/cap15/P22/46b0eda71267a830_Massa_07_Contorno_LC.png,46b0eda71267a8304d4a317cedc52b555662e6d004a61bfba294280d64048b5c,933,779,"PRE: semiamplitude artificial, proporcional à massa.",,Massa_07_Contorno_LC.png
+15,P22,Nano 01 LC,imagens/cap15/P22/8e8ccd3ee772f330_Nano_01_LC.png,8e8ccd3ee772f3307a6b86af260b8fd427d86c970d320de31e8fcda9f292d955,1098,666,CAL: semiamplitudes formais; não intervalos experimentais.,,Nano_01_LC.png
+15,P22,Nano 02 Concordancia,imagens/cap15/P22/7e25c1f629578408_Nano_02_Concordancia.png,7e25c1f6295784082b88b8fbfba36a56d16715a7206a710a930adc74ffc64e6b,1018,746,CAL/PRE: identidade; médias e registros individuais.,,Nano_02_Concordancia.png
+15,P22,Nano 03 Residuos,imagens/cap15/P22/10c9fd6ecb584367_Nano_03_Residuos.png,10c9fd6ecb584367d9da7c192c26aa301e94459ddb5c2fe9fd3c55f2756b9471,1018,682,CAL: não são resíduos de experimentos independentes.,,Nano_03_Residuos.png
+15,P22,Nano 04 Superficie,imagens/cap15/P22/e7de0e96ec88ddcd_Nano_04_Superficie.png,e7de0e96ec88ddcda651d45289b0f0a9ea3bcfdf890d226446d774c14c0b8072,843,860,PRE: superfície do modelo; pontos CAL são médias documentais.,,Nano_04_Superficie.png
+15,P22,Nano 05 Contorno,imagens/cap15/P22/5c0b2f78bff7f000_Nano_05_Contorno.png,5c0b2f78bff7f000682cbdc8c1e4835a2f036a08222cf8dba668322be1496f90,937,779,"PRE: contornos no domínio fechado [-1,+1]².",,Nano_05_Contorno.png
+15,P22,Nano 06 Alias,imagens/cap15/P22/bb3852054acfc1ce_Nano_06_Alias.png,bb3852054acfc1ce5d8d79f92009f569ffc92d35299679118e2cba17a7d037fa,857,861,"HIP/DER: mesmos 5 pontos, superfícies diferentes; a não estimado.",,Nano_06_Alias.png
+15,P22,Nano 07 Historicos,imagens/cap15/P22/7e8943dc1418774a_Nano_07_Historicos.png,7e8943dc1418774af0eb9cd5292a100d4942bbd5d18c01eee27693105006c3f3,1050,778,CAL: reconstrução 2025 direta; 2026 a partir de equações reportadas no capítulo.,,Nano_07_Historicos.png
+16,P14,Mapa Conceitual,imagens/cap16/P14/7b1428033de63e68_CNT735_Capitulo_16_P14_Mapa_Conceitual.png,7b1428033de63e684b32759c7ac0515fc68fee56746accd4030479480710bf0a,1000,640,,,CNT735_Capitulo_16_P14_Mapa_Conceitual.png
+16,P15,Infografico,imagens/cap16/P15/226a4ec8daa2b102_CNT735_Capitulo_16_P15_Infografico.png,226a4ec8daa2b102a53432b4542dc10ad7930886ba50b98ed0c3fbc21fb3694a,1000,640,,,CNT735_Capitulo_16_P15_Infografico.png
+16,P22,01 medias LC,imagens/cap16/P22/26b6d4a7520b3c6d_01_medias_LC.png,26b6d4a7520b3c6dca923190fd5b9c1509b71d49adbf79b2c581695e662c2a21,1131,683,,,01_medias_LC.png
+16,P22,02 geometria,imagens/cap16/P22/80bf52eef5acf02e_02_geometria.png,80bf52eef5acf02ee9414f68c0210dc169e6df2bcbb496f06ae3f2780eb38699,592,684,,,02_geometria.png
+16,P22,030 observado predito,imagens/cap16/P22/5891fef778884a84_030_observado_predito.png,5891fef778884a84ec1afcc4978b5ea0561ac0e63c1c3866171a8510aa6052b0,939,714,,,030_observado_predito.png
+16,P22,031 observado predito,imagens/cap16/P22/26d4fe3e93423b56_031_observado_predito.png,26d4fe3e93423b5625ce92e9ceb86c0ac2621db3ddac8fbaa3626580a69ff0e8,939,715,,,031_observado_predito.png
+16,P22,032 observado predito,imagens/cap16/P22/2e29a07c76050aa7_032_observado_predito.png,2e29a07c76050aa7deb2c14f2a4dbc032e51d23c419c075331ce8f7a37ed5c99,939,715,,,032_observado_predito.png
+16,P22,04 residuos,imagens/cap16/P22/b5d4d17c96e330f4_04_residuos.png,b5d4d17c96e330f4b3fbad24267feafe92c57fff4c095580219086e1724119ab,1099,651,,,04_residuos.png
+16,P22,05 V contorno,imagens/cap16/P22/e78c1762dac91b63_05_V_contorno.png,e78c1762dac91b638fd9b2d70266fef9b939f3c4f67ee81d50a4b1fbb61aaf20,912,730,,,05_V_contorno.png
+16,P22,05 V superficie,imagens/cap16/P22/8ccac5ba4b6b5ecf_05_V_superficie.png,8ccac5ba4b6b5ecfd4363c10ae0a7cdc3b133cd7630857f3594b87ac935e4b72,744,745,,,05_V_superficie.png
+16,P22,06 Q contorno,imagens/cap16/P22/701a0c11531f7464_06_Q_contorno.png,701a0c11531f74644624c3a0bf705b070178e6aded787b7e74fd4e6097ce8160,912,730,,,06_Q_contorno.png
+16,P22,06 Q superficie,imagens/cap16/P22/17e41c344abd8056_06_Q_superficie.png,17e41c344abd8056fc0bb4dcd834dc419fb62a4051419158c7d410480d51c6bf,747,745,,,06_Q_superficie.png
+16,P22,07 alias contorno,imagens/cap16/P22/5ceb82c34a44c1cf_07_alias_contorno.png,5ceb82c34a44c1cf126e232e34fcb7bdedf1dd288a1a1fe41b105932d9acb713,913,731,,,07_alias_contorno.png
+16,P22,07 alias superficie,imagens/cap16/P22/ed2ba5eb46dd629f_07_alias_superficie.png,ed2ba5eb46dd629f6a3982d2336d63cdce81d0f4d2ef24191b75e942ea621148,747,745,,,07_alias_superficie.png
+17,P14,Mapa Conceitual,imagens/cap17/P14/88bade1ac698b56c_CNT735_Capitulo_17_P14_Mapa_Conceitual.png,88bade1ac698b56c6f4abddcfa0741353a3661e7ad2a62ee3240e35fbe567b85,1335,765,,,CNT735_Capitulo_17_P14_Mapa_Conceitual.png
+17,P15,Infografico,imagens/cap17/P15/c58aa4b3e9e9376d_CNT735_Capitulo_17_P15_Infografico.png,c58aa4b3e9e9376d3775790bdb3f87b76734681f6ec048457b9bec64b7910c51,1335,765,,,CNT735_Capitulo_17_P15_Infografico.png
+17,P22,01 medias marginais,imagens/cap17/P22/89968eb764d024ba_01_medias_marginais.png,89968eb764d024ba05040c8feae80d3b8cc90ca700a6b91059e46a3fcd116152,1485,509,,,01_medias_marginais.png
+17,P22,02 coeficientes,imagens/cap17/P22/ddf1eaab82004993_02_coeficientes.png,ddf1eaab8200499350e236f53beea2413f9647449d65db18218ec7bbd68a993e,1110,658,,,02_coeficientes.png
+17,P22,03 observado predito,imagens/cap17/P22/2022a8457ae45ea1_03_observado_predito.png,2022a8457ae45ea1c241901dea1037ab75e6557b6cbffc93c9708645f584c60a,768,733,,,03_observado_predito.png
+17,P22,04 residuos,imagens/cap17/P22/e3b027d023f5cfed_04_residuos.png,e3b027d023f5cfedec23980d7593c3b57354affa5f4b1ca5f7635ddd8f4ec688,1034,583,,,04_residuos.png
+17,P22,05 histograma QQ,imagens/cap17/P22/a382742c97ace4bc_05_histograma_QQ.png,a382742c97ace4bc42e369c9fdc31733b4c6244ec3b5fa975722a0edb20ab828,1335,583,,,05_histograma_QQ.png
+17,P22,06 interacoes,imagens/cap17/P22/601702d3d094d1b7_06_interacoes.png,601702d3d094d1b74035bc5260dc26c6152465053461dbc044cb3d75cd3f7bff,1485,554,,,06_interacoes.png
+17,P22,07 componentes omitidos,imagens/cap17/P22/6c4660d97bbf3586_07_componentes_omitidos.png,6c4660d97bbf358679421694bfe082fc9eb13f48077cd8e2895ea72aca05ab19,1034,584,,,07_componentes_omitidos.png
+17,P22,08 LOO,imagens/cap17/P22/3a6719c41c3edcf1_08_LOO.png,3a6719c41c3edcf1e873427617cfd38c5667cf90f596bd05d09b3489fc2a52f6,1034,585,,,08_LOO.png
+17,P22,09 superficie A 0,imagens/cap17/P22/446ff5eaac6ad217_09_superficie_A_0.png,446ff5eaac6ad2174c5fe217ffe924f6a865a57154c955abbe8915e23443d594,696,705,,,09_superficie_A_0.png
+17,P22,09 superficie A 1,imagens/cap17/P22/8712e704523f288c_09_superficie_A_1.png,8712e704523f288c413468a3565751a0a0c7bfea95377e478fc2ca6a7fd7b067,696,705,,,09_superficie_A_1.png
+17,P22,09 superficie A 2,imagens/cap17/P22/4486f3adda0bc489_09_superficie_A_2.png,4486f3adda0bc489b07d41e7ae25f97b365dbd0db41adea3817e614eee096be4,696,705,,,09_superficie_A_2.png
+17,P22,09 superficie P 0,imagens/cap17/P22/2453ae40f3e61239_09_superficie_P_0.png,2453ae40f3e612396ba4c41f85c16a1b1c0690121252bd41a7fe4dd6cf6a7412,696,705,,,09_superficie_P_0.png
+17,P22,09 superficie P 1,imagens/cap17/P22/af4834f17fad3cae_09_superficie_P_1.png,af4834f17fad3caee8dca75ed69e1ffbfd66cd9c4daf25e3b8f41230baa9abff,696,705,,,09_superficie_P_1.png
+17,P22,09 superficie P 2,imagens/cap17/P22/2b598d25ba0e6357_09_superficie_P_2.png,2b598d25ba0e63570a82bb90d7148ccc81cea9a7de9c700980185017f4953861,696,705,,,09_superficie_P_2.png
+17,P22,09 superficie S 0,imagens/cap17/P22/d8b22af3dbd9acad_09_superficie_S_0.png,d8b22af3dbd9acad4cdaab6b5c01e82f8240200c88418b0d458c022c405bbb3b,696,705,,,09_superficie_S_0.png
+17,P22,09 superficie S 1,imagens/cap17/P22/979b60a529594d82_09_superficie_S_1.png,979b60a529594d827ce2bb31f92f731e3907321b22123e6f6c7c9e1d94bc70d8,696,705,,,09_superficie_S_1.png
+17,P22,09 superficie S 2,imagens/cap17/P22/a742fd203e674149_09_superficie_S_2.png,a742fd203e67414955d704eff32e644c3f2e1e4c710cb1a4c547b11b040e9745,696,705,,,09_superficie_S_2.png
+17,P22,10 contorno A 0,imagens/cap17/P22/b45fb6ff28f71973_10_contorno_A_0.png,b45fb6ff28f71973100beea2b10a806abb52879be57aa21a1d1e902809922c81,856,689,,,10_contorno_A_0.png
+17,P22,10 contorno A 1,imagens/cap17/P22/27ed0e6464dca688_10_contorno_A_1.png,27ed0e6464dca688326d48e3d8b51ec46ef0c8bcbbe56dbd690b7af30c8bf03c,856,689,,,10_contorno_A_1.png
+17,P22,10 contorno A 2,imagens/cap17/P22/5ae578a877bf2315_10_contorno_A_2.png,5ae578a877bf23152c0989e8ca9ec1a76a31552020d73464dcbaea81d4e3310e,856,689,,,10_contorno_A_2.png
+17,P22,10 contorno P 0,imagens/cap17/P22/dcefc0e6117cc38c_10_contorno_P_0.png,dcefc0e6117cc38c6a0d19886548bcca9fab0ac37fd30c7565031f4a88c8f4c6,856,689,,,10_contorno_P_0.png
+17,P22,10 contorno P 1,imagens/cap17/P22/fde40ad28c72b240_10_contorno_P_1.png,fde40ad28c72b240ba6e40a5b97b8800abc549759fcb8c45b11504877eb25a70,856,689,,,10_contorno_P_1.png
+17,P22,10 contorno P 2,imagens/cap17/P22/fe5d8131c643876f_10_contorno_P_2.png,fe5d8131c643876f9b8d853d5c30da03737d668308dfdcb4100a5c14bd387bcb,856,689,,,10_contorno_P_2.png
+17,P22,10 contorno S 0,imagens/cap17/P22/ff8176d66d4522e3_10_contorno_S_0.png,ff8176d66d4522e3e8841b59a67c4d7ee62f951e54442dd59f61b1a64a3302aa,856,689,,,10_contorno_S_0.png
+17,P22,10 contorno S 1,imagens/cap17/P22/2232e0b6765f374a_10_contorno_S_1.png,2232e0b6765f374a46a4a5e78f467793119bfcda15327e5098a83d67d34993da,856,689,,,10_contorno_S_1.png
+17,P22,10 contorno S 2,imagens/cap17/P22/637e47263fae2736_10_contorno_S_2.png,637e47263fae27360cc852e09015b8f9ddf47ee8b78c0c32101396d28a66c7c2,856,689,,,10_contorno_S_2.png
+17,P22,11 nove contornos,imagens/cap17/P22/5d4d5c5deae2a320_11_nove_contornos.png,5d4d5c5deae2a32015d557fe552475b35b98176047378f9a22e514f3a5342733,1448,1238,,,11_nove_contornos.png
+18,P14,Mapa Conceitual,imagens/cap18/P14/a68c00be78931052_CNT735_Capitulo_18_P14_Mapa_Conceitual.png,a68c00be78931052d5f3feb8d0b9cd6b06051fafceb5eed0a09fdf725a843538,1330,760,,,CNT735_Capitulo_18_P14_Mapa_Conceitual.png
+18,P15,Infografico,imagens/cap18/P15/3a266895b7486b62_CNT735_Capitulo_18_P15_Infografico.png,3a266895b7486b6285a5ed985e1038010c16d787687ba93010dd1b05da59d7f6,1330,760,,,CNT735_Capitulo_18_P15_Infografico.png
+18,P22,01 medias marginais,imagens/cap18/P22/fc3e9979c1333289_01_medias_marginais.png,fc3e9979c1333289c605a61f6380dda190bea6a6fd82be0f20f5220cf533a57a,1481,505,,,01_medias_marginais.png
+18,P22,02 coeficientes,imagens/cap18/P22/5cb7ffbc3df5b5bb_02_coeficientes.png,5cb7ffbc3df5b5bbd0b6f820fb378c5a610be927b59974b58b7e1fad4cd3d7a2,1030,655,,,02_coeficientes.png
+18,P22,03 observado predito,imagens/cap18/P22/5b4437615e0d43db_03_observado_predito.png,5b4437615e0d43db9d8951c4d9ac058d0af1d018a7ad7ecb6d8205d6ead0b561,830,731,,,03_observado_predito.png
+18,P22,04 residuos,imagens/cap18/P22/ea9ba2b4f7552adc_04_residuos.png,ea9ba2b4f7552adc818cdcd0b4eb3af8f69737eaa4246a74acfbbeff9ff4a2aa,1031,581,,,04_residuos.png
+18,P22,05 histograma QQ,imagens/cap18/P22/3bb1d6d90c3f8ed4_05_histograma_QQ.png,3bb1d6d90c3f8ed49b34d648f122b75f619f15a61208dbd4db56885c77fb2f46,1331,580,,,05_histograma_QQ.png
+18,P22,06 interacoes,imagens/cap18/P22/b4d3e269fe7e92b4_06_interacoes.png,b4d3e269fe7e92b4052810567c7f34a07439d402389f24d210e563589230754e,1481,550,,,06_interacoes.png
+18,P22,07 omitidos,imagens/cap18/P22/470f8ce41e1a8a75_07_omitidos.png,470f8ce41e1a8a75016de1cb2a3f638e6a7797c4e4ea5833bb3af4e95d66db95,1031,581,,,07_omitidos.png
+18,P22,08 LOO,imagens/cap18/P22/605cf85b65e87515_08_LOO.png,605cf85b65e8751556c5a8d3f0f75985f38a328c9221dcb76fb3e795a047a363,1031,580,,,08_LOO.png
+18,P22,09 superficie alta,imagens/cap18/P22/edd1fb253be84738_09_superficie_alta.png,edd1fb253be847385714c4c8008bf16fc0b2d699e81e44fee576e188a2edb3d6,690,698,,,09_superficie_alta.png
+18,P22,09 superficie baixa,imagens/cap18/P22/e57ecc4b288f3437_09_superficie_baixa.png,e57ecc4b288f3437037c8c50270d2967743a43397990ff13115c23b98a0a755f,690,698,,,09_superficie_baixa.png
+18,P22,10 contornos,imagens/cap18/P22/3620100a17cd546f_10_contornos.png,3620100a17cd546fc60730b6eb0e2740190cebb84acf6e37d7c0fe5f1ad8420f,1476,597,,,10_contornos.png
+18,P22,11 diferenca,imagens/cap18/P22/2560f59b1cbd236c_11_diferenca.png,2560f59b1cbd236c947b26e145f18c0030cbedee804224be469b954e1489e020,879,655,,,11_diferenca.png
+19,P14,Mapa Conceitual,imagens/cap19/P14/8a33a3757151674b_CNT735_Capitulo_19_P14_Mapa_Conceitual.png,8a33a3757151674bfd76513aecbb0461d7b57c672284c7b6e93d4a40ace736e6,1152,590,,,CNT735_Capitulo_19_P14_Mapa_Conceitual.png
+19,P15,Infografico,imagens/cap19/P15/3a0d7afbb38639a6_CNT735_Capitulo_19_P15_Infografico.png,3a0d7afbb38639a6512a9ce4a15a436af764ec6c1e0e6a3acb0208cdcacafdca,1152,590,,,CNT735_Capitulo_19_P15_Infografico.png
+19,P22,01 geometria,imagens/cap19/P22/8326904c0ae7b028_01_geometria.png,8326904c0ae7b028c9577b45da4d7a40b78b17898eb8e61c8b80c7166c741b93,880,884,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",01_geometria.png
+19,P22,02 observados preditos,imagens/cap19/P22/3b25945108acda93_02_observados_preditos.png,3b25945108acda93289c2722ca2d11d5f51d6c7a9ed809019f0129bed3169b43,1061,699,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",02_observados_preditos.png
+19,P22,03 residuos,imagens/cap19/P22/b824b414f9190540_03_residuos.png,b824b414f91905400ebf8b29fa0b09dd448533ba0022f38f2a838901fb15258e,1241,699,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",03_residuos.png
+19,P22,04 coeficientes,imagens/cap19/P22/cab55a679066b5f3_04_coeficientes.png,cab55a679066b5f3fe1046fcf038629123ac9cc75e612b3da6d1dc8986533a79,1240,879,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",04_coeficientes.png
+19,P22,05 superficie A,imagens/cap19/P22/a82a71728fabf08b_05_superficie_A.png,a82a71728fabf08b4ac621794cd0b8e8974426c14f8f77cfc62e79acc31b2333,1965,643,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",05_superficie_A.png
+19,P22,06 superficie S,imagens/cap19/P22/d002a55be764d8d8_06_superficie_S.png,d002a55be764d8d8d06f0cfb43e37927accaca593ad0d03b7700f657741f36f3,1965,643,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",06_superficie_S.png
+19,P22,07 superficie P,imagens/cap19/P22/6f8365bc139b70d4_07_superficie_P.png,6f8365bc139b70d4f3e817a62b008a9419b1df10e949e27d47337ebdca008f29,1964,643,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",07_superficie_P.png
+19,P22,08 variancia,imagens/cap19/P22/88463892786782d1_08_variancia.png,88463892786782d16102ab36b2a70a44f24d133c3180b0df6006777d469cfb56,1241,699,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",08_variancia.png
+19,P22,09 rmse,imagens/cap19/P22/a6c7f51d6b2256d8_09_rmse.png,a6c7f51d6b2256d8a71d5b2f6931414135df675efcf02c685835383bc1ae06c3,1061,699,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",09_rmse.png
+19,P22,10 regressao treino retido,imagens/cap19/P22/1974a00b3dafbddc_10_regressao_treino_retido.png,1974a00b3dafbddc741d86411e63278db0dbeab468a6566582c6fdb55c5bdfdb,1620,720,,"# Galeria científica CAP19
+Figuras 01–09 em SVG e PNG. 01: geometria histórica. 02–09: cálculos P09 a partir de Dados.csv. 05–07: cortes em nível central; escalas comuns entre modelos, escala própria na diferença. 08: variância escalada por σ² comum. IDs não são ordem de execução. Código de reprodução incluído em 00_Controle. Nenhuma figura representa uma nova campanha.
+
+10: regressões separadas de predito sobre observado, treino e holdout. Fonte P09. A reta de identidade não é a regressão. Os 14 pontos retidos não são uma campanha independente.",10_regressao_treino_retido.png
+20,P14,Mapa Conceitual,imagens/cap20/P14/3f11b7b784bb8889_CNT735_Capitulo_20_P14_Mapa_Conceitual.png,3f11b7b784bb888997d3e0663a68711630b36019f0d87c1c375f7655b54ad038,1259,779,,,CNT735_Capitulo_20_P14_Mapa_Conceitual.png
+20,P15,Infografico,imagens/cap20/P15/539bbfeab373dd14_CNT735_Capitulo_20_P15_Infografico.png,539bbfeab373dd14df18a556e5344ed32a5ae5b37caf72d97837732553095785,1259,779,,,CNT735_Capitulo_20_P15_Infografico.png
+20,P22,01 cubo,imagens/cap20/P22/d611913130fa3dea_01_cubo.png,d611913130fa3dea9f215bd1cd082c05461798a86a955d70c0ea98b03f920d62,757,784,,,01_cubo.png
+20,P22,02 obs bor,imagens/cap20/P22/b9fedc2f13579a0c_02_obs_bor.png,b9fedc2f13579a0c250c1c83cb370b5805ee0748e0e359fa7aefe4428f7231d4,1020,619,,,02_obs_bor.png
+20,P22,02 obs fer,imagens/cap20/P22/0e4ecbc199abf89d_02_obs_fer.png,0e4ecbc199abf89d4754de9ad4ffeb36fabb0e128611c5f11469707106984d82,1020,619,,,02_obs_fer.png
+20,P22,03 res bor,imagens/cap20/P22/a9cc21f88ec76779_03_res_bor.png,a9cc21f88ec76779df51611e67d161b184aa9990fadb9463e8368d4b8130979e,1020,619,,,03_res_bor.png
+20,P22,03 res fer,imagens/cap20/P22/43358cc3cfb4a17e_03_res_fer.png,43358cc3cfb4a17ebc171c4e5b2cc68e85a8fe3eb4911a5a524dca017eafa845,1020,618,,,03_res_fer.png
+20,P22,04 efeitos bor,imagens/cap20/P22/d223f3ef16bb4e66_04_efeitos_bor.png,d223f3ef16bb4e66b2fe435e898fc27a0d1bb24c5887d85522212f963e4e5e91,1099,619,,,04_efeitos_bor.png
+20,P22,04 efeitos fer,imagens/cap20/P22/c25175c7b18d7000_04_efeitos_fer.png,c25175c7b18d70002d3a4e727db41a248c89dd733fee72b1387c23ac80fc1f3e,1099,619,,,04_efeitos_fer.png
+20,P22,05 qq bor,imagens/cap20/P22/0e7525c2b01e401d_05_qq_bor.png,0e7525c2b01e401d2bc045f58ff0c57eb9aa744f2a7e81b8f3261df30c6931da,938,619,,,05_qq_bor.png
+20,P22,06 cook bor,imagens/cap20/P22/d3d00a52ff5608ad_06_cook_bor.png,d3d00a52ff5608ada4bf78eddb479741f40ba9d965497025d359a2f1fdd7aca7,1099,618,,,06_cook_bor.png
+20,P22,07 gram,imagens/cap20/P22/a842331735decd00_07_gram.png,a842331735decd0049f6382b9c017bcbe9e4fd4f17b4e52a27d7e8a261e6c4bb,632,618,,,07_gram.png
+21,P14,Mapa Conceitual,imagens/cap21/P14/2f273d651198ba18_CNT735_Capitulo_21_P14_Mapa_Conceitual.png,2f273d651198ba1867d82f4f2a6fac25c2b5392b44769fd6c790924c9bb20a1b,1272,401,,,CNT735_Capitulo_21_P14_Mapa_Conceitual.png
+21,P15,Infografico,imagens/cap21/P15/45c3a20fa94fdb27_CNT735_Capitulo_21_P15_Infografico.png,45c3a20fa94fdb277e54a3d3b2613bfb3881f2946e5ec0a7e75bb4f916d89b2e,1013,715,,,CNT735_Capitulo_21_P15_Infografico.png
+21,P22,01 geometria,imagens/cap21/P22/e6a460649b2bb836_01_geometria.png,e6a460649b2bb83670525a576b3a39d964a0402898543fdcf8cf6a68cd82eb0d,844,683,,,01_geometria.png
+21,P22,Cond3 obs,imagens/cap21/P22/18037e97d36ed641_Cond3_obs.png,18037e97d36ed641f04323679e7b686fbb5de910cd17e09a8ba5f366089e76c6,817,632,,,Cond3_obs.png
+21,P22,Cond3 res,imagens/cap21/P22/3d12a9d49ef0bfd3_Cond3_res.png,3d12a9d49ef0bfd39729816e16b6ad042f5ff5d13c54e7f47687eaf4a950b622,837,632,,,Cond3_res.png
+21,P22,Cond6 obs,imagens/cap21/P22/87ef8499ace7df86_Cond6_obs.png,87ef8499ace7df86d833686602e6f511c4b6021f81521ef4067da7af4d4a54b1,843,632,,,Cond6_obs.png
+21,P22,Cond6 res,imagens/cap21/P22/3cf7c94a86d886d2_Cond6_res.png,3cf7c94a86d886d250185b07bf6b871b32ebe1731f15ec6342bdca693f5a133d,837,632,,,Cond6_res.png
+21,P22,Cond7 contorno,imagens/cap21/P22/99c17f15d8405741_Cond7_contorno.png,99c17f15d8405741a336feee787eb41f10993ba404a1dbe4199f62f2aa723851,934,622,,,Cond7_contorno.png
+21,P22,Cond7 cook,imagens/cap21/P22/683d4452d66eaab8_Cond7_cook.png,683d4452d66eaab8984ba95f1fa0f6db4ae159e499123e33b12ede3e1b438ba6,801,634,,,Cond7_cook.png
+21,P22,Cond7 obs,imagens/cap21/P22/25762bce8509da20_Cond7_obs.png,25762bce8509da20d2966e75a4c78fa9f10520260b26a49967347d6465dee3a2,817,632,,,Cond7_obs.png
+21,P22,Cond7 qq,imagens/cap21/P22/b04a0497dc6b2dd8_Cond7_qq.png,b04a0497dc6b2dd82d84ebc198c06c909f014a55984f43859fd44be8bbcec937,867,632,,,Cond7_qq.png
+21,P22,Cond7 res,imagens/cap21/P22/ad92dba96f53917f_Cond7_res.png,ad92dba96f53917fd7c7750a0d76ffd7b8740e5e2db074b4ea7fa4bbd0980f94,853,632,,,Cond7_res.png
+21,P22,Cond7 superficie,imagens/cap21/P22/0dc06be889bac073_Cond7_superficie.png,0dc06be889bac073d223d68aa8695488c26c639f4364cda49a2b6be9b0915fe1,688,698,,,Cond7_superficie.png
+21,P22,Conv3 obs,imagens/cap21/P22/000920650847d700_Conv3_obs.png,000920650847d70015834d062a15320c7dfb2b31ac302174611cb0ff85433681,793,632,,,Conv3_obs.png
+21,P22,Conv3 res,imagens/cap21/P22/bcbdd223805c60d6_Conv3_res.png,bcbdd223805c60d60fff55cd267517f47b84b44b622467fd51e08f0defcd5729,814,632,,,Conv3_res.png
+21,P22,Conv6 contorno,imagens/cap21/P22/4498d4834ecb2393_Conv6_contorno.png,4498d4834ecb23939d7ee66c60cde205cc00d2911a3eae7620c49f2c39fcd2c5,875,622,,,Conv6_contorno.png
+21,P22,Conv6 cook,imagens/cap21/P22/232079a9a405bfeb_Conv6_cook.png,232079a9a405bfeb73ab770afd2fbe5892da65a614d111994d8278f8e70ae46b,817,634,,,Conv6_cook.png
+21,P22,Conv6 obs,imagens/cap21/P22/ed5dad96a745f5be_Conv6_obs.png,ed5dad96a745f5be7c710811537ab0a9660acd15eff6fcffb445cd8f33bbef39,793,632,,,Conv6_obs.png
+21,P22,Conv6 qq,imagens/cap21/P22/b21fc2c2bfe8763b_Conv6_qq.png,b21fc2c2bfe8763be415cfc89bacbff6679a8619d577ba96aa12b84ed130edd5,812,632,,,Conv6_qq.png
+21,P22,Conv6 res,imagens/cap21/P22/95be38925e8ae098_Conv6_res.png,95be38925e8ae098937f45a06c4539987afe92845f55f7ce13341797085db626,798,632,,,Conv6_res.png
+21,P22,Conv6 superficie,imagens/cap21/P22/6ce74f88b6e8697b_Conv6_superficie.png,6ce74f88b6e8697b1c0d572fef5c328831ea736a128e731920a718f0fdb4699e,676,698,,,Conv6_superficie.png
+21,P22,Conv7 obs,imagens/cap21/P22/4d81b7e937906539_Conv7_obs.png,4d81b7e93790653997b6e6c16d623a559b96f46f5e4b3196c0f019ff25bb4441,793,632,,,Conv7_obs.png
+21,P22,Conv7 res,imagens/cap21/P22/7d00d9d8839d39f3_Conv7_res.png,7d00d9d8839d39f3765a5fcbe3fbc0b8035ea58c13e3563e845eb07b94fbe14e,798,632,,,Conv7_res.png
+21,P22,Edp3 obs,imagens/cap21/P22/4817e751ed91b689_Edp3_obs.png,4817e751ed91b689f517f255a351bfca1f25768b8f878465f063c5ddd00e00ca,801,632,,,Edp3_obs.png
+21,P22,Edp3 res,imagens/cap21/P22/3792bce68782e2ea_Edp3_res.png,3792bce68782e2ea16723d5db8e27980a4de05bd97135cdaac5018ced6fd1332,821,632,,,Edp3_res.png
+21,P22,Edp6 contorno,imagens/cap21/P22/325892fac324e774_Edp6_contorno.png,325892fac324e7741771b48d83e8af0494f7d917d2c2e51d1bacf8bb395a3e06,898,622,,,Edp6_contorno.png
+21,P22,Edp6 cook,imagens/cap21/P22/d4ddf653a38efe13_Edp6_cook.png,d4ddf653a38efe13ca27871b6f606392a2e6907a207637dada7db1d9a3188217,832,634,,,Edp6_cook.png
+21,P22,Edp6 obs,imagens/cap21/P22/2743a91d11f561bc_Edp6_obs.png,2743a91d11f561bc3d6527c8267e0ef5ba98fbc1ab8213ed3a3fddd5d206506c,801,632,,,Edp6_obs.png
+21,P22,Edp6 qq,imagens/cap21/P22/b4545a876ad359ee_Edp6_qq.png,b4545a876ad359eea2f5360453d602777e472489f4119205d62c7bbc87cb4d20,851,632,,,Edp6_qq.png
+21,P22,Edp6 res,imagens/cap21/P22/83d101c77f8e0c26_Edp6_res.png,83d101c77f8e0c2678b90e342451ec31b5f7879d96947a0ce1a3367bb652dbf7,837,632,,,Edp6_res.png
+21,P22,Edp6 superficie,imagens/cap21/P22/9f78d5037eb94e05_Edp6_superficie.png,9f78d5037eb94e0501178f24d810e430462d4f208d47b613e5dd1b6e2ad17429,681,698,,,Edp6_superficie.png
+21,P22,Edp7 obs,imagens/cap21/P22/516a2acdc438b4a0_Edp7_obs.png,516a2acdc438b4a02a79a516633328af76328c6f15848dcd01f2de345a0ce93a,801,632,,,Edp7_obs.png
+21,P22,Edp7 res,imagens/cap21/P22/e51a13e63d6d3a7e_Edp7_res.png,e51a13e63d6d3a7e2885070385a5a6ab05ee2ca9c710fb0d66a9822f8b080969,837,632,,,Edp7_res.png
+21,P22,Log3 obs,imagens/cap21/P22/a2273482d8192d1c_Log3_obs.png,a2273482d8192d1c8227663e2d9534c08fb4555fbfa094764046a1c89aaf0fd1,821,632,,,Log3_obs.png
+21,P22,Log3 res,imagens/cap21/P22/e8e60eefc8f0b544_Log3_res.png,e8e60eefc8f0b544560a7cbc966f61b04fe486f07e82343c969985eb05c8c46f,839,632,,,Log3_res.png
+21,P22,Log6 obs,imagens/cap21/P22/88d95e717d67ce94_Log6_obs.png,88d95e717d67ce94f02d3321e3d65fd4f1caabfaf24556009cafaa504bf005e2,821,632,,,Log6_obs.png
+21,P22,Log6 res,imagens/cap21/P22/b8bacdad2c58545b_Log6_res.png,b8bacdad2c58545b8d3dcd89ff66f569ea60b7fe450c03cc3f073fabecf360df,836,632,,,Log6_res.png
+21,P22,Log7 contorno,imagens/cap21/P22/a13141c231dd2585_Log7_contorno.png,a13141c231dd2585d0a4cb3c6ce34c376f289530b7bd1e8f47c2a45457721da2,903,622,,,Log7_contorno.png
+21,P22,Log7 cook,imagens/cap21/P22/66aa2447b16ac868_Log7_cook.png,66aa2447b16ac8686ae3e96f361d4d859c4cf64a85d0d3e307bf9f3ce688835d,801,634,,,Log7_cook.png
+21,P22,Log7 obs,imagens/cap21/P22/9dfaa94a36fab012_Log7_obs.png,9dfaa94a36fab0127a34e885913cfb9610d74b78ce3d43b228a06f3c150915cc,821,632,,,Log7_obs.png
+21,P22,Log7 qq,imagens/cap21/P22/185d049b7cdd54fa_Log7_qq.png,185d049b7cdd54fa2a12e8ce7495bf3207205ea347ecf4e8c24ee3a5933321e9,851,632,,,Log7_qq.png
+21,P22,Log7 res,imagens/cap21/P22/6458e77e8d2f2f95_Log7_res.png,6458e77e8d2f2f959913a9533f7f0535e6da37e3db7673968d03b8ce5d87d332,837,632,,,Log7_res.png
+21,P22,Log7 superficie,imagens/cap21/P22/411c9e8f7cc44a9a_Log7_superficie.png,411c9e8f7cc44a9a127ba3c093ae19a409a1b84473bc11ea5c1785b2b14c5617,691,698,,,Log7_superficie.png
